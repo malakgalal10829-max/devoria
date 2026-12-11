@@ -1,0 +1,793 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+}
+
+/* Navbar */
+
+.navbar {
+    width: 100%;
+    min-height: 90px;
+    padding: 0 10.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    border-top: 1px solid #222;
+}
+
+/* Logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.logo-icon {
+    width: 42px;
+    height: 42px;
+    background-color: #111;
+    color: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+.logo-icon.rotate {
+    transform: rotate(25deg);
+}
+
+.logo h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111;
+}
+
+/* Navigation */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #777;
+    font-size: 17px;
+    padding: 14px 20px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    background-color: #f1f1f2;
+    color: #111;
+}
+
+/* Icons */
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px;
+}
+
+.icon-btn svg {
+    width: 25px;
+    height: 25px;
+    fill: none;
+    stroke: #111;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.menu-btn {
+    display: none;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 80px;
+        right: 5%;
+        left: 5%;
+        background-color: white;
+        border: 1px solid #eee;
+        border-radius: 18px;
+        padding: 12px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 5px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+        z-index: 10;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        text-align: center;
+    }
+
+    .menu-btn {
+        display: flex;
+    }
+
+    .nav-icons {
+        gap: 18px;
+    }
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+
+    .navbar {
+        min-height: 75px;
+        padding: 0 5%;
+    }
+
+    .logo-icon {
+        width: 38px;
+        height: 38px;
+    }
+
+    .logo h2 {
+        font-size: 21px;
+    }
+
+    .nav-icons {
+        gap: 12px;
+    }
+
+    .icon-btn svg {
+        width: 22px;
+        height: 22px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff;
+    padding: 20px;
+}
+
+/* HERO SECTION */
+
+.hero {
+    max-width: 1500px;
+    min-height: 735px;
+    margin: auto;
+    padding: 80px 70px;
+
+    background-color: #f4f4f5;
+    border-radius: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 40px;
+    overflow: hidden;
+}
+
+
+/* LEFT CONTENT */
+
+.hero-content {
+    flex: 1;
+    max-width: 650px;
+}
+
+.subtitle {
+    display: block;
+    color: #ff553b;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: clamp(45px, 5vw, 86px);
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -3px;
+    color: #111;
+    margin-bottom: 30px;
+}
+
+.hero-content h1 span {
+    color: #ff553b;
+}
+
+.description {
+    max-width: 570px;
+    font-size: 21px;
+    line-height: 1.6;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 60px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 21px 38px;
+    border-radius: 50px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+/* Black Button */
+
+.btn-black {
+    background-color: #111;
+    color: white;
+    border: 1px solid #111;
+}
+
+.btn-black:hover {
+    transform: scale(1.06);
+}
+
+/* White Button */
+
+.btn-white {
+    background-color: white;
+    color: #111;
+    border: 1px solid #e5e5e5;
+}
+
+.btn-white:hover {
+    border: 1px solid #111;
+}
+
+
+/* STATISTICS */
+
+.stats {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.stat h2 {
+    font-size: 34px;
+    color: #111;
+    margin-bottom: 12px;
+}
+
+.stat p {
+    font-size: 16px;
+    color: #777;
+}
+
+
+/* RIGHT VISUAL */
+
+.hero-visual {
+    flex: 1;
+    min-width: 0;
+    max-width: 650px;
+    height: 550px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+
+/* CIRCLE BEHIND CARD */
+
+.circle {
+    position: absolute;
+
+    width: 540px;
+    height: 540px;
+
+    background-color: #e4e4e6;
+    border-radius: 50%;
+
+    z-index: 0;
+}
+
+
+/* PRODUCT CARD */
+
+.product-card {
+    width: 510px;
+    height: 510px;
+
+    background-color: #fff;
+    border-radius: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    z-index: 1;
+
+    transform: rotate(3deg);
+
+    box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+
+    transition: transform 0.5s ease;
+}
+
+/* Card moves only on hover */
+
+.hero-visual:hover .product-card {
+    transform: rotate(0deg) translateY(-12px);
+}
+
+
+/* SMART WATCH */
+
+.watch {
+    width: 245px;
+    height: 465px;
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Watch Straps */
+
+.watch-strap {
+    width: 150px;
+    height: 155px;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background: linear-gradient(
+        90deg,
+        #101010,
+        #292929,
+        #080808
+    );
+
+    z-index: 1;
+}
+
+.top-strap {
+    top: 0;
+    border-radius: 35px 35px 10px 10px;
+}
+
+.bottom-strap {
+    bottom: 0;
+    border-radius: 10px 10px 35px 35px;
+}
+
+
+/* Watch Body */
+
+.watch-body {
+    width: 235px;
+    height: 270px;
+
+    background: linear-gradient(
+        135deg,
+        #444,
+        #050505,
+        #333
+    );
+
+    border: 9px solid #171717;
+    border-radius: 55px;
+
+    padding: 10px;
+
+    position: relative;
+    z-index: 2;
+
+    box-shadow:
+        0 5px 12px rgba(0,0,0,0.4),
+        inset 0 0 5px #777;
+}
+
+
+/* Watch Screen */
+
+.watch-screen {
+    width: 100%;
+    height: 100%;
+
+    border-radius: 38px;
+    background:
+        radial-gradient(ellipse at 50% 50%, #ff8b32, transparent 35%),
+        radial-gradient(ellipse at 25% 30%, #a94716, transparent 40%),
+        radial-gradient(ellipse at 75% 70%, #e35b12, transparent 35%),
+        linear-gradient(135deg, #080808, #321307, #050505);
+
+    position: relative;
+    overflow: hidden;
+
+    border: 2px solid #555;
+}
+
+/* Decorative Screen Design */
+
+.screen-design {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    color: #ff9c45;
+    font-size: 45px;
+
+    text-shadow: 0 0 15px #ff6a18;
+}
+
+.screen-design span:nth-child(1) {
+    transform: translateY(-45px) rotate(30deg);
+}
+
+.screen-design span:nth-child(2) {
+    font-size: 65px;
+}
+
+.screen-design span:nth-child(3) {
+    transform: translateY(45px) rotate(-30deg);
+}
+
+
+/* Watch Hands */
+
+.watch-hands {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hand {
+    position: absolute;
+    width: 4px;
+    background: white;
+    border-radius: 5px;
+}
+
+.hour {
+    height: 48px;
+    transform: rotate(55deg) translateY(-12px);
+}
+
+.minute {
+    height: 65px;
+    transform: rotate(185deg) translateY(-16px);
+}
+
+.watch-center {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+/* Watch Crown */
+
+.watch-crown {
+    width: 15px;
+    height: 35px;
+
+    background: linear-gradient(90deg, #333, #888, #222);
+
+    position: absolute;
+    right: -5px;
+    top: 105px;
+
+    border-radius: 5px;
+    z-index: 3;
+}
+
+
+/* FLOATING BADGES */
+
+.floating-badge {
+    background-color: white;
+    border-radius: 22px;
+
+    padding: 17px 22px;
+
+    position: absolute;
+    z-index: 4;
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+
+    animation: floating 3s ease-in-out infinite;
+}
+
+/* Offer */
+
+.offer {
+    top: 65px;
+    left: -5px;
+}
+
+.offer p {
+    font-size: 15px;
+    color: #777;
+    margin-bottom: 4px;
+}
+
+.offer h3 {
+    color: #ff553b;
+    font-size: 28px;
+}
+
+/* Rating */
+
+.rating {
+    bottom: 75px;
+    right: -5px;
+    animation-delay: 1s;
+}
+
+.stars {
+    color: #ffa51e;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.rating p {
+    font-size: 14px;
+    color: #777;
+}
+
+
+/* FLOATING ANIMATION */
+
+@keyframes floating {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-13px);
+    }
+
+}
+
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        padding: 65px 30px;
+        gap: 55px;
+    }
+
+    .hero-content {
+        max-width: 650px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 58px;
+    }
+
+    .description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .stats {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        width: 100%;
+        height: 550px;
+    }
+
+    .offer {
+        left: 5%;
+    }
+
+    .rating {
+        right: 5%;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .hero {
+        padding: 45px 18px;
+        border-radius: 25px;
+        gap: 40px;
+    }
+
+    .subtitle {
+        font-size: 13px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+        letter-spacing: -2px;
+    }
+
+    .description {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 40px;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 240px;
+        text-align: center;
+        padding: 17px 20px;
+    }
+
+    .stats {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .stat h2 {
+        font-size: 25px;
+    }
+
+    .stat p {
+        font-size: 12px;
+    }
+
+    .hero-visual {
+        height: 390px;
+    }
+
+    .circle {
+        width: 300px;
+        height: 300px;
+    }
+
+    .product-card {
+        width: 290px;
+        height: 330px;
+        border-radius: 35px;
+    }
+
+    .watch {
+        transform: scale(0.68);
+    }
+
+    .offer {
+        top: 15px;
+        left: -5px;
+        padding: 12px 15px;
+    }
+
+    .offer h3 {
+        font-size: 20px;
+    }
+
+    .offer p {
+        font-size: 12px;
+    }
+
+    .rating {
+        bottom: 10px;
+        right: -5px;
+        padding: 12px 15px;
+    }
+
+    .stars {
+        font-size: 16px;
+    }
+
+    .rating p {
+        font-size: 11px;
+    }
+
+}
+
